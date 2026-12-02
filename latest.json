@@ -3,19 +3,18 @@
   "product": "rf-qol-agent",
   "channel": "beta",
   "architecture": "windows-x64",
-  "version": "2.0.0-beta.84",
-  "release_sequence": 94,
-  "published_at": "2026-11-30T17:22:11.539223+00:00",
-  "expires_at": "2026-12-30T17:22:11.539223+00:00",
+  "version": "2.0.0-beta.85",
+  "release_sequence": 95,
+  "published_at": "2026-12-02T22:36:47.211006+00:00",
+  "expires_at": "2027-01-01T22:36:47.211006+00:00",
   "key_id": "update-agent-2026-08",
-  "file": "RF-Next-Companion-Setup-2.0.0-beta.84.exe",
-  "size": 68730617,
-  "sha256": "5921bfbf185b60281e1f87b8fe328ae8a6851f67e778dad84fd546d84d50ee6a",
-  "url": "https://raw.githubusercontent.com/Carvalho3009/RFNextInfo/download/rf-qol-agent-2.0.0-beta.84/RF-Next-Companion-Setup-2.0.0-beta.84.exe",
+  "file": "RF-Next-Companion-Setup-2.0.0-beta.85.exe",
+  "size": 67318290,
+  "sha256": "a9b4d6e068fcbca31af30d95d640d46755f00decf21dbbece5926af7871b5a24",
+  "url": "https://raw.githubusercontent.com/Carvalho3009/RFNextInfo/download/rf-qol-agent-2.0.0-beta.85/RF-Next-Companion-Setup-2.0.0-beta.85.exe",
   "rollback_compatible_from": [
-    "2.0.0-beta.81",
-    "2.0.0-beta.82",
-    "2.0.0-beta.83"
+    "2.0.0-beta.83",
+    "2.0.0-beta.84"
   ],
-  "signature": "LEAlzDd0jSD_sZ0mjM8LVZ2jcjHCep7kMvFOooKUUKtlZd0p7IH0CnrgqPPjQ1gvZxWWvJ4Mx_Zads7ywb6MBw"
+  "signature": "hQ4DtBNuttWMWWx8O07hx95Db0Cs4_ug7YyiTgpicBHeR6U5b4G0xIUjnVWZyuSHCR4O3M5IZfIYYgHu6ocPDQ"
 }
