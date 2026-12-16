@@ -1,0 +1,18 @@
+{
+  "product": "rf-qol",
+  "component": "rf-qol-agent",
+  "successor": "Coletor Novus",
+  "version": "0.1.0-alpha",
+  "release_sequence": 98,
+  "channel": "beta",
+  "installer_sha256": "8858b12416c7d364a63527203a5ecdb0f454309ca7c54dba1c76b81055e7c9db",
+  "manifest_sha256": "0db6847ae1359304f35195b6b9b297a1f5033ac5bec438874b7a9fcd03fe3a9a",
+  "installed_by_task": false,
+  "authenticode": false,
+  "release": true,
+  "commit": "ba30a10c5e18427af222f6b4e8a7fd553a85b9e0",
+  "commit_role": "local-build-source-snapshot",
+  "windows_validation": "isolated",
+  "novus_regression_tests": 139,
+  "installer_validation_sha256": "534c84965739f101db694e86ebfc68e11f3f917cd4d93e951d19d0a2c3077dab"
+}
